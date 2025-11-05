@@ -131,6 +131,10 @@ public class Program
                         }
                     } while (starttraining != "YES");
                 break;
+
+                case 2:
+
+                break;
             }
                 
 
